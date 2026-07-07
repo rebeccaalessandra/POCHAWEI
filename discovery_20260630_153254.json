@@ -1,0 +1,962 @@
+{
+  "base_url": "https://la5.fusionsolar.huawei.com",
+  "explored_at": "2026-06-30T18:27:35.421898+00:00",
+  "stations": [
+    {
+      "code": "NE=33743834",
+      "name": "UFV TAMBASA G2",
+      "raw": {
+        "capacity": 2302.3,
+        "contactMethod": null,
+        "contactPerson": null,
+        "gridConnectionDate": "2024-03-25T10:13:03-03:00",
+        "latitude": "-19.892867",
+        "longitude": "-44.072256",
+        "plantAddress": "Via Manoel Jacinto Coelho Júnior, 1001 - Campina Verde, Contagem - MG, 32150-245",
+        "plantCode": "NE=33743834",
+        "plantName": "UFV TAMBASA G2"
+      },
+      "station_real_kpi": {
+        "data": [
+          {
+            "stationCode": "NE=33743834",
+            "dataItemMap": {
+              "total_income": 4238233.14,
+              "total_power": 5898679.04,
+              "day_on_grid_energy": 0.0,
+              "day_power": 6775.5,
+              "day_use_energy": 0.0,
+              "day_income": 4742.9,
+              "real_health_state": 3,
+              "month_power": 200428.38
+            }
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844055730,
+          "stationCodes": "NE=33743834"
+        },
+        "success": true
+      },
+      "dev_list": {
+        "data": [
+          {
+            "devDn": "NE=33858460",
+            "devName": "Inversor 1.1",
+            "devTypeId": 1,
+            "esnCode": "ES2240060657",
+            "id": 1000000033858460,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743835",
+            "devName": "Logger-1021A0183124",
+            "devTypeId": 63,
+            "esnCode": "1021A0183124",
+            "id": 1000000033743835,
+            "invType": null,
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "Smart Logger",
+            "optimizerNumber": null,
+            "softwareVersion": "Smartlogger V300R023C10SPC551",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743836",
+            "devName": "Inversor 2.9",
+            "devTypeId": 1,
+            "esnCode": "ES2240060557",
+            "id": 1000000033743836,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743837",
+            "devName": "Inversor 2.10",
+            "devTypeId": 1,
+            "esnCode": "ES2240060580",
+            "id": 1000000033743837,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743838",
+            "devName": "Inversor 2.16",
+            "devTypeId": 1,
+            "esnCode": "ES2240060566",
+            "id": 1000000033743838,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743847",
+            "devName": "Inversor 1.8",
+            "devTypeId": 1,
+            "esnCode": "ES2240060615",
+            "id": 1000000033743847,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743848",
+            "devName": "Inversor 1.2",
+            "devTypeId": 1,
+            "esnCode": "ES2240060613",
+            "id": 1000000033743848,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743849",
+            "devName": "Inversor 1.7",
+            "devTypeId": 1,
+            "esnCode": "ES2240060622",
+            "id": 1000000033743849,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743850",
+            "devName": "Inversor 1.4",
+            "devTypeId": 1,
+            "esnCode": "ES2240060651",
+            "id": 1000000033743850,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743851",
+            "devName": "Inversor 2.12",
+            "devTypeId": 1,
+            "esnCode": "ES2240060624",
+            "id": 1000000033743851,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743839",
+            "devName": "Inversor 2.14",
+            "devTypeId": 1,
+            "esnCode": "ES2240060582",
+            "id": 1000000033743839,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743840",
+            "devName": "Inversor 2.11",
+            "devTypeId": 1,
+            "esnCode": "ES2240060554",
+            "id": 1000000033743840,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743841",
+            "devName": "Inversor 2.15",
+            "devTypeId": 1,
+            "esnCode": "ES2240060642",
+            "id": 1000000033743841,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743842",
+            "devName": "Inversor 2.13",
+            "devTypeId": 1,
+            "esnCode": "ES2240060647",
+            "id": 1000000033743842,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743843",
+            "devName": "Inversor 1.6",
+            "devTypeId": 1,
+            "esnCode": "ES2240060666",
+            "id": 1000000033743843,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743844",
+            "devName": "Inversor 1.3",
+            "devTypeId": 1,
+            "esnCode": "ES2240060646",
+            "id": 1000000033743844,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          },
+          {
+            "devDn": "NE=33743846",
+            "devName": "Inversor 1.5",
+            "devTypeId": 1,
+            "esnCode": "ES2240060683",
+            "id": 1000000033743846,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892867,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC135",
+            "stationCode": "NE=33743834"
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844058090,
+          "stationCodes": "NE=33743834"
+        },
+        "success": true
+      }
+    },
+    {
+      "code": "NE=36510196",
+      "name": "UFV Tamig (Tambasinha)",
+      "raw": {
+        "capacity": 895.95,
+        "contactMethod": "renato@tambasa.com.br",
+        "contactPerson": null,
+        "gridConnectionDate": "2025-05-01T12:27:41-03:00",
+        "latitude": "-19.909030",
+        "longitude": "-44.050284",
+        "plantAddress": "Rua das Perobas, 900 - Cincão, Contagem - MG, 32371-617",
+        "plantCode": "NE=36510196",
+        "plantName": "UFV Tamig (Tambasinha)"
+      },
+      "station_real_kpi": {
+        "data": [
+          {
+            "stationCode": "NE=36510196",
+            "dataItemMap": {
+              "total_income": 1294942.05,
+              "total_power": 1295339.67,
+              "day_on_grid_energy": 0.0,
+              "day_power": 2662.92,
+              "day_use_energy": 0.0,
+              "day_income": 2662.92,
+              "real_health_state": 3,
+              "month_power": 77617.17
+            }
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844060220,
+          "stationCodes": "NE=36510196"
+        },
+        "success": true
+      },
+      "dev_list": {
+        "data": [
+          {
+            "devDn": "NE=36510410",
+            "devName": "INV03",
+            "devTypeId": 1,
+            "esnCode": "1022C5510730",
+            "id": 1000000036510410,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90903,
+            "longitude": -44.050284,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC129",
+            "stationCode": "NE=36510196"
+          },
+          {
+            "devDn": "NE=36510412",
+            "devName": "INV02",
+            "devTypeId": 1,
+            "esnCode": "6T2249033077",
+            "id": 1000000036510412,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90903,
+            "longitude": -44.050284,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC128",
+            "stationCode": "NE=36510196"
+          },
+          {
+            "devDn": "NE=36510414",
+            "devName": "INV01",
+            "devTypeId": 1,
+            "esnCode": "6T2249033079",
+            "id": 1000000036510414,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90903,
+            "longitude": -44.050284,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC128",
+            "stationCode": "NE=36510196"
+          },
+          {
+            "devDn": "NE=36510198",
+            "devName": "Logger-102225323311",
+            "devTypeId": 63,
+            "esnCode": "102225323311",
+            "id": 1000000036510198,
+            "invType": null,
+            "latitude": -19.90903,
+            "longitude": -44.050284,
+            "model": "Smart Logger",
+            "optimizerNumber": null,
+            "softwareVersion": "Smartlogger V300R023C00SPC172",
+            "stationCode": "NE=36510196"
+          },
+          {
+            "devDn": "NE=36510413",
+            "devName": "INV04",
+            "devTypeId": 1,
+            "esnCode": "ES2210030211",
+            "id": 1000000036510413,
+            "invType": "SUN2000-40KTL-M3",
+            "latitude": -19.90903,
+            "longitude": -44.050284,
+            "model": "SUN2000-40KTL-M3",
+            "optimizerNumber": 0,
+            "softwareVersion": "V100R001C20SPC134",
+            "stationCode": "NE=36510196"
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844062413,
+          "stationCodes": "NE=36510196"
+        },
+        "success": true
+      }
+    },
+    {
+      "code": "NE=33712149",
+      "name": "UFV TAMBASA G1",
+      "raw": {
+        "capacity": 3502.68,
+        "contactMethod": null,
+        "contactPerson": null,
+        "gridConnectionDate": "2024-03-22T10:24:15-03:00",
+        "latitude": "-19.892862",
+        "longitude": "-44.072256",
+        "plantAddress": "Via Manoel Jacinto Coelho Júnior, 1001 - Campina Verde, Contagem - MG, 32150-245, Brasil",
+        "plantCode": "NE=33712149",
+        "plantName": "UFV TAMBASA G1"
+      },
+      "station_real_kpi": {
+        "data": [
+          {
+            "stationCode": "NE=33712149",
+            "dataItemMap": {
+              "total_income": 6910631.13,
+              "total_power": 9492741.33,
+              "day_on_grid_energy": 0.0,
+              "day_power": 11735.06,
+              "day_use_energy": 0.0,
+              "day_income": 8214.68,
+              "real_health_state": 3,
+              "month_power": 318453.76
+            }
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844245090,
+          "stationCodes": "NE=33712149"
+        },
+        "success": true
+      },
+      "dev_list": {
+        "data": [
+          {
+            "devDn": "NE=33712155",
+            "devName": "Inversor 1.5",
+            "devTypeId": 1,
+            "esnCode": "ES2190053829",
+            "id": 1000000033712155,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712154",
+            "devName": "Inversor 1.4",
+            "devTypeId": 1,
+            "esnCode": "ES21B0011906",
+            "id": 1000000033712154,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712153",
+            "devName": "Inversor 1.1",
+            "devTypeId": 1,
+            "esnCode": "ES2470032249",
+            "id": 1000000033712153,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC118",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712152",
+            "devName": "Inversor 1.6",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036939",
+            "id": 1000000033712152,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712151",
+            "devName": "Inversor 1.7",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036920",
+            "id": 1000000033712151,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712150",
+            "devName": "Logger-1",
+            "devTypeId": 63,
+            "esnCode": "1021A0183080",
+            "id": 1000000033712150,
+            "invType": null,
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "Smart Logger",
+            "optimizerNumber": null,
+            "softwareVersion": "Smartlogger V300R023C10SPC551",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712158",
+            "devName": "Inversor 1.3",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036903",
+            "id": 1000000033712158,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712157",
+            "devName": "Inversor 2.13",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036953",
+            "id": 1000000033712157,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712156",
+            "devName": "Inversor 1.2",
+            "devTypeId": 1,
+            "esnCode": "ES21B0011936",
+            "id": 1000000033712156,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712248",
+            "devName": "Inversor 2.12",
+            "devTypeId": 1,
+            "esnCode": "ES21B0057570",
+            "id": 1000000033712248,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712247",
+            "devName": "Inversor 3.24",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036959",
+            "id": 1000000033712247,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712246",
+            "devName": "Inversor 2.17",
+            "devTypeId": 1,
+            "esnCode": "ES2190053809",
+            "id": 1000000033712246,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712245",
+            "devName": "Inversor 1.10",
+            "devTypeId": 1,
+            "esnCode": "ES21B0011935",
+            "id": 1000000033712245,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712244",
+            "devName": "Inversor 3.21",
+            "devTypeId": 1,
+            "esnCode": "ES2190053808",
+            "id": 1000000033712244,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712256",
+            "devName": "Inversor 2.16",
+            "devTypeId": 1,
+            "esnCode": "ES21B0057561",
+            "id": 1000000033712256,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712255",
+            "devName": "Inversor 3.23",
+            "devTypeId": 1,
+            "esnCode": "ES2190053835",
+            "id": 1000000033712255,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712254",
+            "devName": "Inversor 3.25",
+            "devTypeId": 1,
+            "esnCode": "ES2190053816",
+            "id": 1000000033712254,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712253",
+            "devName": "Inversor 1.8",
+            "devTypeId": 1,
+            "esnCode": "ES21B0057567",
+            "id": 1000000033712253,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712252",
+            "devName": "Inversor 3.22",
+            "devTypeId": 1,
+            "esnCode": "ES21B0057569",
+            "id": 1000000033712252,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712251",
+            "devName": "Inversor 2.20",
+            "devTypeId": 1,
+            "esnCode": "ES2190053865",
+            "id": 1000000033712251,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712250",
+            "devName": "Inversor 2.11",
+            "devTypeId": 1,
+            "esnCode": "ES2190053840",
+            "id": 1000000033712250,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712249",
+            "devName": "Inversor 2.19",
+            "devTypeId": 1,
+            "esnCode": "ES2190053881",
+            "id": 1000000033712249,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712260",
+            "devName": "Inversor 2.18",
+            "devTypeId": 1,
+            "esnCode": "ES21B0011893",
+            "id": 1000000033712260,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712259",
+            "devName": "Inversor 1.9",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036952",
+            "id": 1000000033712259,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712258",
+            "devName": "Inversor 2.15",
+            "devTypeId": 1,
+            "esnCode": "ES2190053830",
+            "id": 1000000033712258,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          },
+          {
+            "devDn": "NE=33712257",
+            "devName": "Inversor 2.14",
+            "devTypeId": 1,
+            "esnCode": "ES21B0036871",
+            "id": 1000000033712257,
+            "invType": "SUN2000-100KTL-H1",
+            "latitude": -19.892862,
+            "longitude": -44.072256,
+            "model": "SUN2000-100KTL-H1",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R001C30SPC115",
+            "stationCode": "NE=33712149"
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844247459,
+          "stationCodes": "NE=33712149"
+        },
+        "success": true
+      }
+    },
+    {
+      "code": "NE=35129464",
+      "name": "UFV Tambasa - Gimat",
+      "raw": {
+        "capacity": 1141.8,
+        "contactMethod": null,
+        "contactPerson": null,
+        "gridConnectionDate": "2024-12-04T16:54:41-03:00",
+        "latitude": "-19.908680",
+        "longitude": "-44.051440",
+        "plantAddress": "Rua das Perobas, 250 - Cincão, Contagem - MG, 32315-080, Brasil",
+        "plantCode": "NE=35129464",
+        "plantName": "UFV Tambasa - Gimat"
+      },
+      "station_real_kpi": {
+        "data": [
+          {
+            "stationCode": "NE=35129464",
+            "dataItemMap": {
+              "total_income": 1656648.84,
+              "total_power": 2370266.18,
+              "day_on_grid_energy": 0.0,
+              "day_power": 3691.3,
+              "day_use_energy": 0.0,
+              "day_income": 2583.91,
+              "real_health_state": 3,
+              "month_power": 108270.18
+            }
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844369948,
+          "stationCodes": "NE=35129464"
+        },
+        "success": true
+      },
+      "dev_list": {
+        "data": [
+          {
+            "devDn": "NE=35129468",
+            "devName": "Inversor 3",
+            "devTypeId": 1,
+            "esnCode": "1022C5510759",
+            "id": 1000000035129468,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90868,
+            "longitude": -44.05144,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC138",
+            "stationCode": "NE=35129464"
+          },
+          {
+            "devDn": "NE=35129470",
+            "devName": "Inversor 4",
+            "devTypeId": 1,
+            "esnCode": "1022C5204240",
+            "id": 1000000035129470,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90868,
+            "longitude": -44.05144,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC138",
+            "stationCode": "NE=35129464"
+          },
+          {
+            "devDn": "NE=35129469",
+            "devName": "Inversor 2",
+            "devTypeId": 1,
+            "esnCode": "1022C5439738",
+            "id": 1000000035129469,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90868,
+            "longitude": -44.05144,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC138",
+            "stationCode": "NE=35129464"
+          },
+          {
+            "devDn": "NE=35129471",
+            "devName": "Inversor 1",
+            "devTypeId": 1,
+            "esnCode": "1022C5510723",
+            "id": 1000000035129471,
+            "invType": "SUN2000-215KTL-H0",
+            "latitude": -19.90868,
+            "longitude": -44.05144,
+            "model": "SUN2000-215KTL-H0",
+            "optimizerNumber": 0,
+            "softwareVersion": "V300R001C00SPC138",
+            "stationCode": "NE=35129464"
+          },
+          {
+            "devDn": "NE=35129466",
+            "devName": "Logger-102225322080",
+            "devTypeId": 63,
+            "esnCode": "102225322080",
+            "id": 1000000035129466,
+            "invType": null,
+            "latitude": -19.90868,
+            "longitude": -44.05144,
+            "model": "Smart Logger",
+            "optimizerNumber": null,
+            "softwareVersion": "Smartlogger V300R023C00SPC172",
+            "stationCode": "NE=35129464"
+          },
+          {
+            "devDn": "NE=35315698",
+            "devName": "Inversor 5",
+            "devTypeId": 1,
+            "esnCode": "HV22C0274503",
+            "id": 1000000035315698,
+            "invType": "SUN2000-25KTL-M5",
+            "latitude": -19.90868,
+            "longitude": -44.05144,
+            "model": "SUN2000-25KTL-M5",
+            "optimizerNumber": 0,
+            "softwareVersion": "V200R022C10SPC102",
+            "stationCode": "NE=35129464"
+          }
+        ],
+        "failCode": 0,
+        "message": null,
+        "params": {
+          "currentTime": 1782844372198,
+          "stationCodes": "NE=35129464"
+        },
+        "success": true
+      }
+    }
+  ]
+}
